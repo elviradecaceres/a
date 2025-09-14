@@ -1,0 +1,1 @@
+<a href="../../index.html" onclick="localStorage.setItem('ar','completed')">Finish ➡</a>
